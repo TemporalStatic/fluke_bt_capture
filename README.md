@@ -33,7 +33,7 @@ No vendor drivers are needed. The FTDI USB‑UART driver is already included in 
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/yourname/fluke_bt_capture.git
+git clone https://github.com/TemporalStatic/fluke_bt_capture.git
 cd fluke_bt_capture
 pip install pyserial
 ```
